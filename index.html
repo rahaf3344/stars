@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بوابة الكون | المشروع البرمجي</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+        }
+
+        body {
+            background-color: #0b0e14;
+            color: #e0e6ed;
+            line-height: 1.4;
+        }
+
+        /* الهيدر - شريط التنقل */
+        header {
+            background-color: #161b22;
+            height: 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 5%;
+            border-bottom: 2px solid #3081d0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo { color: #3081d0; font-size: 22px; font-weight: bold; }
+        .logo span { color: #fff; }
+
+        nav ul { list-style: none; display: flex; }
+        nav ul li { margin-right: 15px; }
+        nav ul li a { text-decoration: none; color: #f0f6fc; font-size: 15px; transition: 0.3s; }
+        nav ul li a:hover { color: #3081d0; }
+
+        /* قسم الترحيب */
+        .hero {
+            background: linear-gradient(rgba(11, 14, 20, 0.8), rgba(11, 14, 20, 0.8)), 
+                        url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=1000');
+            background-size: cover;
+            background-position: center;
+            height: 200px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .hero h1 { font-size: 1.8rem; color: #3081d0; }
+
+        /* الأقسام المشتركة */
+        .container { padding: 30px 5%; }
+        .section-title { text-align: center; margin-bottom: 20px; font-size: 22px; color: #fff; border-right: 4px solid #3081d0; padding-right: 10px; display: inline-block; }
+
+        /* قسم "أهدافنا وتخطيطنا" - التصميم الجديد */
+        .planning-box {
+            background: #161b22;
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            border: 1px dashed #3081d0;
+        }
+
+        .planning-box h3 { color: #3081d0; margin-bottom: 10px; }
+        .planning-box p { font-size: 14px; color: #8b949e; }
+
+        /* شبكة الخدمات */
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background: #0d1117;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            border: 1px solid #30363d;
+        }
+
+        .card h3 { color: #3081d0; font-size: 16px; margin-bottom: 8px; }
+        .card p { font-size: 12px; color: #8b949e; }
+
+        footer {
+            background-color: #0d1117;
+            color: #484f58;
+            text-align: center;
+            padding: 15px;
+            font-size: 12px;
+            border-top: 1px solid #30363d;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Cosmos<span>Gate</span></div>
+        <nav>
+            <ul>
+                <li><a href="#">الرئيسية</a></li>
+                <li><a href="#">من نحن</a></li>
+                <li><a href="#">خدماتنا</a></li>
+                <li><a href="#">اتصل بنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>مشروع استكشاف الفضاء</h1>
+        <p>رؤية تقنية برمجية في علوم الفلك</p>
+    </section>
+
+    <main class="container">
+        
+        <h2 class="section-title">خارطة بناء المشروع</h2>
+        
+        <div class="planning-box">
+            <h3>🎯 هدف المشروع</h3>
+            <p>يهدف هذا الموقع إلى تقديم نموذج برمجي متطور باستخدام HTML و CSS، يهدف لنشر المعرفة الفلكية بأسلوب عصري يواكب توجهات التحول الرقمي.</p>
+        </div>
+
+        <div class="planning-box">
+            <h3>📝 مرحلة التخطيط</h3>
+            <p>تم تصميم الموقع بناءً على تخطيط مسبق يوزع العناصر (Header, Nav, Main, Footer) لضمان سهولة التصفح، مع اختيار ألوان "النمط الليلي" لتعزيز الهوية البصرية للفضاء.</p>
+        </div>
+
+        <h2 class="section-title">خدماتنا التقنية</h2>
+        <div class="grid-container">
+            <div class="card">
+                <h3>بناء الهيكل HTML</h3>
+                <p>تنظيم المحتوى بطريقة احترافية تسهل على محركات البحث فهم الموقع.</p>
+            </div>
+            <div class="card">
+                <h3>تنسيق CSS</h3>
+                <p>إضفاء الطابع الجمالي واستخدام أنظمة Grid و Flexbox للتنسيق.</p>
+            </div>
+            <div class="card">
+                <h3>واجهة المستخدم</h3>
+                <p>تصميم متجاوب وسلس يضمن تجربة مريحة لكافة الزوار.</p>
+            </div>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>جميع الحقوق محفوظة &copy; 2026 | مشروع بوابة الكون التعليمي</p>
+    </footer>
+
+</body>
+</html>
